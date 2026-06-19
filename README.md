@@ -341,9 +341,3 @@ Possible improvements include:
 * RAG (Retrieval-Augmented Generation)
 * Docker Deployment
 * Cloud Deployment (AWS/Azure/GCP)
-
----
-
-# License
-
-This project is intended for learning and educational purposes.
